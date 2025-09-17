@@ -1,0 +1,73 @@
+.main {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+
+    .video_box {
+        top: 90px;
+        position: relative;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        gap: 25px;
+
+        .animatedText {
+            position: absolute;
+            margin-top: 20px;
+            font-variant: inherit;
+            width: 75%;
+            text-align: center;
+            font-size: 7vw;
+            /* top: 5px; */
+            font-weight: 900;
+            font-style: italic;
+            color: #fff;
+            filter: brightness(100%);
+            /* animation: bounce 5s ease-in-out infinite; */
+        }
+
+        video {
+            width: 100%;
+            margin: 0 15px;
+        }
+    }
+}
+
+.tandem-ico {
+    display: block;
+    position: absolute;
+    z-index: 900;
+    width: 250px;
+    top: 15px;
+    
+}
+
+@media screen and (max-width: 1054px) {
+    .tandem-ico {
+        display: none;
+    }
+}
+
+@keyframes bounce {
+    0% {
+        filter: brightness(0%);
+    }
+
+    25% {
+        filter: brightness(20%);
+    }
+
+    50% {
+        filter: brightness(50%);
+    }
+
+    75% {
+        filter: brightness(75%);
+
+    }
+
+    100% {
+        filter: brightness(100%);
+    }
+}

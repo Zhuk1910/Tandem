@@ -1,0 +1,106 @@
+@font-face {
+    font-family: "Oswald-Regular";
+    src: url("../fonts/Oswald-Regular.ttf");
+}
+
+@font-face {
+    font-family: "AlfaSlabOne-";
+    src: url("../fonts/AlfaSlabOne-Regular.ttf");
+}
+
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    font-family: "Oswald-Regular";
+}
+
+.header {
+    display: flex;
+    justify-content: space-evenly;
+    gap: 10vw;
+    align-items: center;
+    padding: 10px 0;
+    width: 100vw;
+    position: fixed;
+    z-index: 1000;
+    background-color: #fff;
+
+
+    height: 90px;
+
+    border-bottom: 1px solid #000;
+
+    .ico a img {
+        width: 90px;
+        border-radius: 50%;
+        cursor: none;
+    }
+
+    .site_name img {
+        height: 65px;
+
+    }
+
+    .navigation {
+        display: flex;
+        gap: 30px;
+
+        a {
+            font-size: 18px;
+            padding: 5px 7px;
+            border-radius: 5px;
+
+
+        }
+
+        a:hover {
+            box-shadow: 2px 3px 15px #a185ef;
+        }
+    }
+}
+
+.main {}
+
+.footer {
+    height: 250px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    justify-content: center;
+    align-items: center;
+    border-top: 1px solid #000;
+    margin-top: 50px;
+
+    .social_icons {
+        display: flex;
+        justify-content: center;
+        gap: 5px;
+
+    }
+
+    .date_p span {
+        font-family: "Oswald-Bold";
+        color: #c1a0ca;
+        font-weight: 1000;
+    }
+}
+
+a {
+    text-decoration: none;
+    color: #000;
+}
+
+
+
+
+button, input {
+    outline: none;
+    background-color: #fff;
+
+}
+
+span {
+    color: #c1a0ca;
+    font-weight: 1000;
+}
